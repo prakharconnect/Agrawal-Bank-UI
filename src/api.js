@@ -8,8 +8,7 @@ const api = axios.create({
     headers: {
         'Content-Type': 'application/json',
     },
-    // 2. Ye zaroori hai taaki browser Auth0 ke session cookies backend tak bhej sake
-    withCredentials: true 
+    
 });
 
 export default api;

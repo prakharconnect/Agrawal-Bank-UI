@@ -135,7 +135,7 @@ const LandingPage = () => {
 
           <div className="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-xs text-slate-500">
-              © 2026 Agrawal Bank Ltd. All rights reserved. | CIN: U65190MH2026PLC123456 | RBI Lic. No: AB-9920
+                        Designed With Love By Prakhar and Sajal 
             </p>
             <div className="flex gap-6 text-xs text-slate-500">
               <a href="#" className="hover:text-white">Privacy Policy</a>
